@@ -1,11 +1,8 @@
 streamlit
 pandas
-numpy
-scikit-learn
-joblib
-fastapi
-uvicorn
-sqlalchemy
+matplotlib
 nltk
-pyarrow
+scikit-learn
 tweepy
+sqlalchemy
+requests
