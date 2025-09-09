@@ -14,8 +14,6 @@ except Exception:
     st.warning("matplotlib not installed — using Streamlit native charts as fallback.")
 
 
-from Database_cennection import fetch_latest_posts  # adjust to your actual function
-
 st.set_page_config(page_title="HarmWatch — Dashboard", layout="wide")
 
 st.title("HarmWatch — Live Feed Dashboard")
