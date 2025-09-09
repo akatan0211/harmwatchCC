@@ -1,8 +1,19 @@
-# streamlit_app.py
+
+
 import streamlit as st
 import pandas as pd
 import time
-import matplotlib.pyplot as plt
+
+# Try to import matplotlib; fall back gracefully if not available
+try:
+    import matplotlib.pyplot as plt
+    MATPLOTLIB_AVAILABLE = True
+except Exception:
+    plt = None
+    MATPLOTLIB_AVAILABLE = False
+    st.warning("matplotlib not installed — using Streamlit native charts as fallback.")
+
+
 from Database_cennection import fetch_latest_posts  # adjust to your actual function
 
 st.set_page_config(page_title="HarmWatch — Dashboard", layout="wide")
